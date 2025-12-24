@@ -1,0 +1,23 @@
+🏦 Bank System v1.0
+A professional C++ console application for managing bank clients and transactions with permanent file storage.
+
+🌟 Features
+Client Management: Add, find, update, and delete client records.
+
+Transactions: Perform deposits and withdrawals with balance validation.
+
+Data Persistence: Saves all data to Clients.txt automatically.
+
+Clean UI: Easy-to-navigate menus with formatted tables.
+
+🛠️ How it Works
+Load: The program reads Clients.txt and converts text lines into sclient objects.
+
+Process: Data is stored in a vector for fast access during the session.
+
+Save: Every time you change a balance or delete a client, the program overwrites the file with the updated data.
+
+📝 Usage
+Main Menu: Control account settings and look up users.
+
+Transaction Menu: Manage the "money" side (deposits, withdrawals, and total bank assets).
